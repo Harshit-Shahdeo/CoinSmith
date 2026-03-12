@@ -7,11 +7,12 @@ import { CoinContextProvider } from './context/coinContext'
 
 
 createRoot(document.getElementById('root')).render(
-  <BrowserRouter>
   <StrictMode>
-    <CoinContextProvider>
-    <App />
-    </CoinContextProvider>
+    {/* ADD THE BASENAME HERE */}
+    <BrowserRouter basename="/CoinSmith"> 
+      <CoinContextProvider>
+        <App />
+      </CoinContextProvider>
+    </BrowserRouter>
   </StrictMode>,
-  </BrowserRouter>
 )
