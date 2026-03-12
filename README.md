@@ -1,16 +1,53 @@
-# React + Vite
+Crypto Price Tracker
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A responsive cryptocurrency price tracking web application built using React and Tailwind CSS. The application provides real-time market data, detailed cryptocurrency insights, and interactive price trend visualizations by integrating the CoinGecko API and Google Charts.
 
-Currently, two official plugins are available:
+Features
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) (or [oxc](https://oxc.rs) when used in [rolldown-vite](https://vite.dev/guide/rolldown)) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+Displays the top 10 cryptocurrencies with current prices and 24-hour percentage changes
 
-## React Compiler
+Search functionality for retrieving data of any cryptocurrency supported by CoinGecko
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+Dedicated pages for individual cryptocurrencies with detailed market information
 
-## Expanding the ESLint configuration
+Interactive historical price charts rendered using Google Charts
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+Fully responsive user interface styled with Tailwind CSS
+
+Technologies Used
+
+React
+
+Tailwind CSS
+
+CoinGecko API
+
+Google Charts
+
+React Router
+
+Installation and Setup
+
+Clone the repository and run the application locally using the following commands:
+
+git clone https://github.com/Harshit-Shahdeo/crypto-price-tracker.git
+cd crypto-price-tracker
+npm install
+npm start
+
+
+The application will be available at:
+
+http://localhost:3000
+
+Application Workflow
+
+Real-time cryptocurrency data is fetched from the CoinGecko REST API
+
+React hooks (useState, useEffect) are used for state and data management
+
+Client-side routing is implemented using React Router
+
+URL parameters are used to fetch and display data for individual cryptocurrencies
+
+Historical market data is processed and visualized through Google Charts.
